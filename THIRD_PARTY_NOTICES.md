@@ -1,3 +1,14 @@
+<!--
+ *******************************************************************************
+ * ThemeBulletin —                                                             *
+ * File: /THIRD_PARTY_NOTICES.md                                               *
+ * Purpose: Documents third-party fonts, licenses, and attribution notices.    *
+ * Author: Alysha Pursley                                                      *
+ * Copyright: (c) 2026 Alysha Pursley.                                         *
+ * License: Proprietary; see LICENSE                                           *
+ *******************************************************************************
+-->                                                                             
+
 # Third-Party Notices
 
 This file identifies third-party software and externally hosted font families used by ThemeBulletin. The notices below concern those third-party works only.
@@ -134,6 +145,11 @@ This license is copied in full below, and is also available at:
 [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0)
 
 ----------------------------------------------------------------------
+
+The Apache license is reproduced verbatim, including its official appendix.
+The bracketed copyright fields in that appendix are instructional examples,
+not incomplete ThemeBulletin attribution. Rancho’s actual copyright notice is
+provided above; ThemeBulletin’s own copyright and license are in `LICENSE`.
 
 ### APACHE LICENSE Version 2.0 - January 2004
 
