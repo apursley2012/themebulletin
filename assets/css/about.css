@@ -60,7 +60,7 @@
 }
 
 .about-title-note p {
-  font-family: "Englebert", cursive;
+  font-family: 'Englebert', cursive;
   font-style: normal;
   margin: 0 0 0.9rem;
   font-size: 1.375rem;
@@ -71,7 +71,7 @@
 }
 
 .about-title-note h2 {
-  font-family: "Ribeye Marrow", serif;
+  font-family: 'Ribeye Marrow', serif;
   font-weight: 700;
   font-style: normal;
   font-size: 2.5rem;
@@ -80,8 +80,6 @@
   overflow-wrap: anywhere;
   hyphens: none;
 }
-
-
 
 /*
  * The three papers form one fixed composition; changing these coordinates is
