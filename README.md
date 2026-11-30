@@ -7,9 +7,7 @@ Date: August 2026
 
 <div align="center">
 
-
 <img src="./assets/images/theme-bulletin-logo.png" alt="ThemeBulletin Logo" width="auto" height=“512px”>
-
 
 <h1>Theme Bulletin</h1>
 
@@ -28,104 +26,104 @@ Date: August 2026
 <details open>
 <summary><h2><strong>Table of Contents 📖</strong></h2></summary>
 
-*   [Project Overview 🔎](#project-overview)
-    *   [Purpose 🎯](#purpose)
-    *   [Design Style and Inspiration 🎨](#design-style-and-inspiration)
-    *   [Main Color Palette 🌈](#main-color-palette)
-    *   [Preview Screenshots 🖼️](#preview-screenshots)
-*   [Key Features ✨](#key-features)
-*   [Tech Stack 🛠️](#tech-stack)
-*   [Live Demo 🚀](#live-demo)
-*   [Installation 📦](#installation)
-    *   [Local Use 💻](#local-use)
-    *   [GitHub Pages Deployment 🌐](#github-pages-deployment)
-*   [Usage 🧭](#usage)
-*   [Project Structure 🗂️](#project-structure)
-    *   [Pages Included 📄](#pages-included)
-    *   [Core Files and Architecture 🧩](#core-files-and-architecture)
-    *   [File and Folder Structure 🌳](#file-and-folder-structure)
-*   [Themes 🧷](#themes)
-    *   [Categories 🗂️](#theme-categories)
-        *   [Developer & Systems](#developer-systems)
-            *   [Developer Dossier](#theme-developer-dossier)
-            *   [Developer.exe](#theme-developer-exe)
-            *   [Dev Mode](#theme-dev-mode)
-            *   [Dev Nexus](#theme-dev-nexus)
-            *   [DevOS](#theme-dev-os)
-            *   [Dev.Void](#theme-dev-void)
-            *   [Sys Core](#theme-sys-core)
-            *   [Telemetry](#theme-telemetry)
-            *   [Log Portfolio](#theme-log-portfolio)
-            *   [Digital Domain](#theme-digital-domain)
-            *   [Artisan Developer](#theme-artisan-developer)
-            *   [A Master Artificer](#theme-a-master-artificer)
-        *   [Retro & Gaming](#retro-gaming)
-            *   [Webmaster](#theme-webmaster)
-            *   [Web Surfer](#theme-web-surfer)
-            *   [Web Weaver](#theme-web-weaver)
-            *   [Retro Webpage](#theme-retro-webpage)
-            *   [Dark Retro Webpage](#theme-dark-retro-webpage)
-            *   [Neon Retro Web](#theme-neon-retro-web)
-            *   [Neocities Dev](#theme-neocities-dev)
-            *   [Y2K Web](#theme-y2k-web)
-            *   [Y2K Webring](#theme-y2k-webring)
-            *   [Guest-Portfolio.Dev](#theme-guest-portfolio.dev)
-            *   [Choose Your Destiny](#theme-choose-your-destiny)
-            *   [Windows XP](#theme-windows-xp)
-            *   [Windows XP Developer](#theme-windows-xp-developer)
-            *   [Windows 98](#theme-windows-98)
-            *   [Old Windows](#theme-old-windows)
-            *   [RetroWin](#theme-retrowin)
-            *   [Neon Retro Sys Admin](#theme-neon-retro-sys-admin)
-            *   [Dev Mode Arcade](#theme-dev-mode-arcade)
-            *   [Player One](#theme-player-one)
-            *   [Press Start](#theme-press-start)
-            *   [V-Doom](#theme-v-doom)
-            *   [Dev Arcade](#theme-dev-arcade)
-        *   [Space & Creative](#space-creative)
-            *   [Observatory](#theme-observatory)
-            *   [Space Mission](#theme-space-mission)
-            *   [Cosmic Developer](#theme-cosmic-developer)
-            *   [Aurora Cosmos](#theme-aurora-cosmos)
-            *   [Aurora Drift](#theme-aurora-drift)
-            *   [Aurora Borealis](#theme-aurora-borealis)
-            *   [Retro Cosmic Arcade](#theme-retro-cosmic-arcade)
-            *   [Colorful](#theme-colorful)
-            *   [Color Melt](#theme-color-melt)
-            *   [Groovy](#theme-groovy)
-            *   [Dyed in the Wool](#theme-dyed-in-the-wool)
-        *   [Spooky & Magical](#spooky-magical)
-            *   [Oracle](#theme-oracle)
-            *   [Full-Stack Sorcerer](#theme-full-stack-sorcerer)
-            *   [Digital Alchemy](#theme-digital-alchemy)
-            *   [Digital Coven](#theme-digital-coven)
-            *   [Systems Witch](#theme-systems-witch)
-            *   [Sys-Witch](#theme-sys-witch)
-            *   [Witch Dev](#theme-witch-dev)
-            *   [The Craft](#theme-the-craft)
-            *   [Spell Index](#theme-spell-index)
-            *   [Sorcerer](#theme-sorcerer)
-            *   [Full Moon](#theme-full-moon)
-            *   [Fortune Seeker](#theme-fortune-seeker)
-            *   [Magical](#theme-magical)
-            *   [Dev Haunt](#theme-dev-haunt)
-            *   [Spooky](#theme-spooky)
-            *   [Spooky Developer](#theme-spooky-developer)
-            *   [Mystery Haunting](#theme-mystery-haunting)
-            *   [Welcome Mortals](#theme-welcome-mortals)
-            *   [Nightshade](#theme-nightshade)
-*   [Collection Relationship 🗞️](#collection-relationship)
-*   [Customization Guide 🎨](#customization-guide)
-*   [Accessibility and Browser Compatibility ♿](#accessibility-and-browser-compatibility)
-*   [Repository Relationship 🔗](#repository-relationship)
-*   [Project Scope and Limitations 📌](#project-scope-and-limitations)
-*   [Possible Future Enhancements 💡](#possible-future-enhancements)
-*   [Contributing 🤝](#contributing)
-    *   [Reporting Issues 🐛](#reporting-issues)
-    *   [Requesting Additions 📝](#requesting-additions)
-*   [License 📜](#license)
-*   [Important Links 🔗](#important-links)
-*   [Attrubution ℹ️️](#attribution)
+- [Project Overview 🔎](#project-overview)
+  - [Purpose 🎯](#purpose)
+  - [Design Style and Inspiration 🎨](#design-style-and-inspiration)
+  - [Main Color Palette 🌈](#main-color-palette)
+  - [Preview Screenshots 🖼️](#preview-screenshots)
+- [Key Features ✨](#key-features)
+- [Tech Stack 🛠️](#tech-stack)
+- [Live Demo 🚀](#live-demo)
+- [Installation 📦](#installation)
+  - [Local Use 💻](#local-use)
+  - [GitHub Pages Deployment 🌐](#github-pages-deployment)
+- [Usage 🧭](#usage)
+- [Project Structure 🗂️](#project-structure)
+  - [Pages Included 📄](#pages-included)
+  - [Core Files and Architecture 🧩](#core-files-and-architecture)
+  - [File and Folder Structure 🌳](#file-and-folder-structure)
+- [Themes 🧷](#themes)
+  - [Categories 🗂️](#theme-categories)
+    - [Developer & Systems](#developer-systems)
+      - [Developer Dossier](#theme-developer-dossier)
+      - [Developer.exe](#theme-developer-exe)
+      - [Dev Mode](#theme-dev-mode)
+      - [Dev Nexus](#theme-dev-nexus)
+      - [DevOS](#theme-dev-os)
+      - [Dev.Void](#theme-dev-void)
+      - [Sys Core](#theme-sys-core)
+      - [Telemetry](#theme-telemetry)
+      - [Log Portfolio](#theme-log-portfolio)
+      - [Digital Domain](#theme-digital-domain)
+      - [Artisan Developer](#theme-artisan-developer)
+      - [A Master Artificer](#theme-a-master-artificer)
+    - [Retro & Gaming](#retro-gaming)
+      - [Webmaster](#theme-webmaster)
+      - [Web Surfer](#theme-web-surfer)
+      - [Web Weaver](#theme-web-weaver)
+      - [Retro Webpage](#theme-retro-webpage)
+      - [Dark Retro Webpage](#theme-dark-retro-webpage)
+      - [Neon Retro Web](#theme-neon-retro-web)
+      - [Neocities Dev](#theme-neocities-dev)
+      - [Y2K Web](#theme-y2k-web)
+      - [Y2K Webring](#theme-y2k-webring)
+      - [Guest-Portfolio.Dev](#theme-guest-portfolio.dev)
+      - [Choose Your Destiny](#theme-choose-your-destiny)
+      - [Windows XP](#theme-windows-xp)
+      - [Windows XP Developer](#theme-windows-xp-developer)
+      - [Windows 98](#theme-windows-98)
+      - [Old Windows](#theme-old-windows)
+      - [RetroWin](#theme-retrowin)
+      - [Neon Retro Sys Admin](#theme-neon-retro-sys-admin)
+      - [Dev Mode Arcade](#theme-dev-mode-arcade)
+      - [Player One](#theme-player-one)
+      - [Press Start](#theme-press-start)
+      - [V-Doom](#theme-v-doom)
+      - [Dev Arcade](#theme-dev-arcade)
+    - [Space & Creative](#space-creative)
+      - [Observatory](#theme-observatory)
+      - [Space Mission](#theme-space-mission)
+      - [Cosmic Developer](#theme-cosmic-developer)
+      - [Aurora Cosmos](#theme-aurora-cosmos)
+      - [Aurora Drift](#theme-aurora-drift)
+      - [Aurora Borealis](#theme-aurora-borealis)
+      - [Retro Cosmic Arcade](#theme-retro-cosmic-arcade)
+      - [Colorful](#theme-colorful)
+      - [Color Melt](#theme-color-melt)
+      - [Groovy](#theme-groovy)
+      - [Dyed in the Wool](#theme-dyed-in-the-wool)
+    - [Spooky & Magical](#spooky-magical)
+      - [Oracle](#theme-oracle)
+      - [Full-Stack Sorcerer](#theme-full-stack-sorcerer)
+      - [Digital Alchemy](#theme-digital-alchemy)
+      - [Digital Coven](#theme-digital-coven)
+      - [Systems Witch](#theme-systems-witch)
+      - [Sys-Witch](#theme-sys-witch)
+      - [Witch Dev](#theme-witch-dev)
+      - [The Craft](#theme-the-craft)
+      - [Spell Index](#theme-spell-index)
+      - [Sorcerer](#theme-sorcerer)
+      - [Full Moon](#theme-full-moon)
+      - [Fortune Seeker](#theme-fortune-seeker)
+      - [Magical](#theme-magical)
+      - [Dev Haunt](#theme-dev-haunt)
+      - [Spooky](#theme-spooky)
+      - [Spooky Developer](#theme-spooky-developer)
+      - [Mystery Haunting](#theme-mystery-haunting)
+      - [Welcome Mortals](#theme-welcome-mortals)
+      - [Nightshade](#theme-nightshade)
+- [Collection Relationship 🗞️](#collection-relationship)
+- [Customization Guide 🎨](#customization-guide)
+- [Accessibility and Browser Compatibility ♿](#accessibility-and-browser-compatibility)
+- [Repository Relationship 🔗](#repository-relationship)
+- [Project Scope and Limitations 📌](#project-scope-and-limitations)
+- [Possible Future Enhancements 💡](#possible-future-enhancements)
+- [Contributing 🤝](#contributing)
+  - [Reporting Issues 🐛](#reporting-issues)
+  - [Requesting Additions 📝](#requesting-additions)
+- [License 📜](#license)
+- [Important Links 🔗](#important-links)
+- [Attrubution ℹ️️](#attribution)
 
 </details>
 
@@ -135,10 +133,6 @@ Date: August 2026
 
 <details open>
 <summary><h2><strong>Project Overview 🔎</strong></h2></summary>
-
-
-
-
 
 **Theme Bulletin** is a searchable catalog for a collection of standalone website themes. Instead of reducing dozens of distinct designs to repository links, it gives each theme a visible identity through categories, short descriptions, home-page previews, live demos, repository links, and individual documentation.
 
@@ -153,18 +147,14 @@ The README follows that same catalog model. It documents how Theme Bulletin is o
 <details open>
 <summary><h3><strong>Purpose 🎯</strong></h3></summary>
 
-
-
-
 I created **Theme Bulletin** because a growing collection of standalone website themes becomes difficult to browse once it is reduced to a long list of repository links. The project gives the collection a central catalog where each theme can be searched, filtered by category, previewed, checked for availability, and opened as a live site or repository. Its purpose is to make the themes easy to discover and compare while allowing every design to remain an independent, reusable project with its own code and documentation.
+
 </details>
 
 <a id="design-style-and-inspiration"></a>
 
 <details open>
 <summary><h3><strong>Design Style and Inspiration 🎨</strong></h3></summary>
-
-
 
 Theme Bulletin is built around a literal bulletin-board idea rather than a conventional theme gallery. Cork tones create the shared surface, while yellow, blue, pink, green, and cream paper colors distinguish theme notes and supporting information. Dark ink, green controls, and orange accents keep the collection navigable even when many notes are visible at once. The physical-board metaphor gives the collection its personality, but search, filtering, status, previews, and links remain the functional center.
 
@@ -175,28 +165,24 @@ Theme Bulletin is built around a literal bulletin-board idea rather than a conve
 <details open>
 <summary><h3><strong>Main Color Palette 🌈</strong></h3></summary>
 
-
-
-
-
 I pulled the palette below directly from the current project stylesheet `assets/css/01-sticky-note-bulletin-board.css`.
 
 Each row lists every interface-use category identified for that exact color value in the documented stylesheet analysis. When one hex value is reused for several jobs, I keep all of those uses together in the same row instead of reducing it to a single generic label.
 
-| Hex | Color Name | Complete Use in the Interface |
-| --- | --- | --- |
-| `#CAA06F` | Cork | Main bulletin-board surface |
-| `#8D6138` | Dark Cork | Cork depth; edges; and darker board details |
-| `#3F2B19` | Cork Shadow | Deep shadows and board contrast |
-| `#FFF6A9` | Sticky Yellow | Yellow theme notes and paper surfaces |
-| `#C9F3FF` | Sticky Blue | Blue theme notes and paper surfaces |
-| `#FFD1E3` | Sticky Pink | Pink theme notes and paper surfaces |
-| `#CFF7D2` | Sticky Green | Green theme notes and paper surfaces |
-| `#FFFDF4` | Paper White | Cream-white notes; cards; and light surfaces |
-| `#20252C` | Ink | Primary text and strong interface details |
-| `#4A525C` | Soft Ink | Secondary text and supporting copy |
-| `#2D6A4F` | Board Green | Navigation; actions; and functional accents |
-| `#D86C2F` | Board Orange | Secondary accent and highlighted controls |
+| Hex       | Color Name    | Complete Use in the Interface                |
+| --------- | ------------- | -------------------------------------------- |
+| `#CAA06F` | Cork          | Main bulletin-board surface                  |
+| `#8D6138` | Dark Cork     | Cork depth; edges; and darker board details  |
+| `#3F2B19` | Cork Shadow   | Deep shadows and board contrast              |
+| `#FFF6A9` | Sticky Yellow | Yellow theme notes and paper surfaces        |
+| `#C9F3FF` | Sticky Blue   | Blue theme notes and paper surfaces          |
+| `#FFD1E3` | Sticky Pink   | Pink theme notes and paper surfaces          |
+| `#CFF7D2` | Sticky Green  | Green theme notes and paper surfaces         |
+| `#FFFDF4` | Paper White   | Cream-white notes; cards; and light surfaces |
+| `#20252C` | Ink           | Primary text and strong interface details    |
+| `#4A525C` | Soft Ink      | Secondary text and supporting copy           |
+| `#2D6A4F` | Board Green   | Navigation; actions; and functional accents  |
+| `#D86C2F` | Board Orange  | Secondary accent and highlighted controls    |
 
 </details>
 
@@ -205,13 +191,11 @@ Each row lists every interface-use category identified for that exact color valu
 <details open>
 <summary><h3><strong>Preview Screenshots 🖼️</strong></h3></summary>
 
-
 <div align="center">
 
 <img src="./assets/images/themebulletin-home.jpg" alt="ThemeBulletin Home Page Screenshot" width="65%">
 
 </div>
-
 
 Click any preview image in the repository screenshot folder to open the full-size file.
 
@@ -231,16 +215,14 @@ The gallery uses paired, centered images when screenshots are present. Keep scre
 <details open>
 <summary><h2><strong>Key Features ✨</strong></h2></summary>
 
-
-
-*   **Browse the linked portfolio-theme collection from one page**
-*   **Search themes by name and descriptive content**
-*   **Filter by theme category**
-*   **Open theme-specific detail pages and previews**
-*   **Jump to each available live demo and source repository**
-*   **Display unavailable/manual-review status without hiding the entry**
-*   **Keep the gallery data in a dedicated theme data file**
-*   **Use a responsive bulletin-board interface rather than a generic card dashboard**
+- **Browse the linked portfolio-theme collection from one page**
+- **Search themes by name and descriptive content**
+- **Filter by theme category**
+- **Open theme-specific detail pages and previews**
+- **Jump to each available live demo and source repository**
+- **Display unavailable/manual-review status without hiding the entry**
+- **Keep the gallery data in a dedicated theme data file**
+- **Use a responsive bulletin-board interface rather than a generic card dashboard**
 
 </details>
 
@@ -251,14 +233,12 @@ The gallery uses paired, centered images when screenshots are present. Keep scre
 <details open>
 <summary><h2><strong>Tech Stack 🛠️</strong></h2></summary>
 
-
-
-*   **HTML**
-*   **CSS**
-*   **JavaScript**
-*   **Data-driven theme metadata**
-*   **GitHub Pages**
-*   **Static image assets**
+- **HTML**
+- **CSS**
+- **JavaScript**
+- **Data-driven theme metadata**
+- **GitHub Pages**
+- **Static image assets**
 
 </details>
 
@@ -268,8 +248,6 @@ The gallery uses paired, centered images when screenshots are present. Keep scre
 
 <details open>
 <summary><h2><strong>Live Demo 🚀</strong></h2></summary>
-
-
 
 Open the published project here:
 
@@ -284,16 +262,12 @@ Open the published project here:
 <details open>
 <summary><h2><strong>Installation 📦</strong></h2></summary>
 
-
-
 </details>
 
 <a id="local-use"></a>
 
 <details open>
 <summary><h3><strong>Local Use 💻</strong></h3></summary>
-
-
 
 1. Clone or download the repository.
 2. Keep the existing folder structure intact so the page can still find its styles, scripts, data, and assets.
@@ -307,8 +281,6 @@ Open the published project here:
 <details open>
 <summary><h3><strong>GitHub Pages Deployment 🌐</strong></h3></summary>
 
-
-
 For the static/public portion, keep `index.html` at the repository root, use relative asset paths, then enable **Settings → Pages → Deploy from a branch → main → / (root)**. Projects that include Python, Node, MongoDB, authentication, browser automation, or another server runtime still need an appropriate backend host for those server-dependent features.
 
 </details>
@@ -319,8 +291,6 @@ For the static/public portion, keep `index.html` at the repository root, use rel
 
 <details open>
 <summary><h2><strong>Usage 🧭</strong></h2></summary>
-
-
 
 Start with the main page and follow the project’s primary workflow. The interface is intended to be usable without reading the source first, while the case studies, articles, documentation, and source folders provide the deeper implementation context. Where browser storage is used, saved information belongs to that browser/device unless the project explicitly includes a shared backend.
 
@@ -333,8 +303,6 @@ Start with the main page and follow the project’s primary workflow. The interf
 <details open>
 <summary><h2><strong>Project Structure 🗂️</strong></h2></summary>
 
-
-
 </details>
 
 <a id="pages-included"></a>
@@ -342,15 +310,13 @@ Start with the main page and follow the project’s primary workflow. The interf
 <details open>
 <summary><h3><strong>Pages Included 📄</strong></h3></summary>
 
-
-
-| Page / Area | Purpose |
-| --- | --- |
-| `index.html` | Main bulletin-board gallery |
-| `data/themes.js` | Theme inventory, links, categories, summaries, and availability data |
-| `assets/css/01-sticky-note-bulletin-board.css` | Primary bulletin-board design |
-| `assets/css/theme-detail.css` | Theme detail-page styling |
-| `theme detail pages` | Individual theme information and preview views |
+| Page / Area                                    | Purpose                                                              |
+| ---------------------------------------------- | -------------------------------------------------------------------- |
+| `index.html`                                   | Main bulletin-board gallery                                          |
+| `data/themes.js`                               | Theme inventory, links, categories, summaries, and availability data |
+| `assets/css/01-sticky-note-bulletin-board.css` | Primary bulletin-board design                                        |
+| `assets/css/theme-detail.css`                  | Theme detail-page styling                                            |
+| `theme detail pages`                           | Individual theme information and preview views                       |
 
 </details>
 
@@ -358,8 +324,6 @@ Start with the main page and follow the project’s primary workflow. The interf
 
 <details open>
 <summary><h3><strong>Core Files and Architecture 🧩</strong></h3></summary>
-
-
 
 The repository separates the public interface from supporting source and documentation where the project needs that distinction. The important rule is that **Theme Bulletin should be documented as the project it is**, not as a generic theme or one-size-fits-all site. Files that implement the main workflow belong with the application, while case studies, articles, source history, data, or backend code are documented according to their real role.
 
@@ -369,8 +333,6 @@ The repository separates the public interface from supporting source and documen
 
 <details open>
 <summary><h3><strong>File and Folder Structure 🌳</strong></h3></summary>
-
-
 
 ```text
 themebulletin/
@@ -1198,8 +1160,6 @@ A dark botanical and mystical portfolio with elegant typography, constellation-l
 <details open>
 <summary><h2><strong>Collection Relationship 🗞️</strong></h2></summary>
 
-
-
 Theme Bulletin is the directory, not the source repository for every theme. The gallery stores the metadata needed to browse the collection and links outward to each standalone theme repository. That separation means one theme can be updated, repaired, or documented without forcing the entire collection into one shared build.
 
 Unavailable themes are kept visible when that status is useful. Instead of fabricating a preview or silently removing the entry, Theme Bulletin can mark a theme for manual review until its source files are restored.
@@ -1212,8 +1172,6 @@ Unavailable themes are kept visible when that status is useful. Instead of fabri
 
 <details open>
 <summary><h2><strong>Customization Guide 🎨</strong></h2></summary>
-
-
 
 The safest way to customize or extend **Theme Bulletin** is to preserve its existing workflow first, then change one layer at a time. Update project content and data in the files that already own that information, keep visual changes inside the existing style system, and test every page that shares the changed component or data source. New features should solve a problem that belongs to this project instead of copying a feature from an unrelated application.
 
@@ -1228,8 +1186,6 @@ For visual changes, update the documented palette intentionally and re-check con
 <details open>
 <summary><h2><strong>Accessibility and Browser Compatibility ♿</strong></h2></summary>
 
-
-
 The public interface should remain keyboard-navigable, readable at common mobile and desktop widths, and usable without relying on color alone to communicate state. Form controls should keep visible labels or accessible names, images should use meaningful `alt` text, focus indicators should remain visible, and decorative animation should respect reduced-motion preferences when motion is present. Browser compatibility should be checked in current Safari, Chrome, Firefox, and Edge where practical.
 
 </details>
@@ -1240,8 +1196,6 @@ The public interface should remain keyboard-navigable, readable at common mobile
 
 <details open>
 <summary><h2><strong>Repository Relationship 🔗</strong></h2></summary>
-
-
 
 **Theme Bulletin** is documented as its own project. Supporting case studies, articles, source history, static presentation layers, or backend/runtime folders are parts of this repository only when they help explain or run this project. They should not be described as separate replacement projects.
 
@@ -1256,8 +1210,6 @@ Where this repository contains both a static GitHub Pages layer and source that 
 <details open>
 <summary><h2><strong>Project Scope and Limitations 📌</strong></h2></summary>
 
-
-
 This README separates what the published browser version can do from functionality that belongs to a backend, database, native application, notebook, or other runtime. Static hosting limitations are stated where they materially affect the project. The documentation should not imply that GitHub Pages is providing server-side authentication, Python execution, MongoDB access, SMS delivery, or another service it cannot actually run.
 
 </details>
@@ -1269,12 +1221,10 @@ This README separates what the published browser version can do from functionali
 <details open>
 <summary><h2><strong>Possible Future Enhancements 💡</strong></h2></summary>
 
-
-
-*   Add automated validation for every live-demo and repository link
-*   Refresh preview images whenever individual themes change
-*   Add richer filtering without making the bulletin board feel like a conventional database table
-*   Keep unavailable-theme status synchronized with the actual source repositories
+- Add automated validation for every live-demo and repository link
+- Refresh preview images whenever individual themes change
+- Add richer filtering without making the bulletin board feel like a conventional database table
+- Keep unavailable-theme status synchronized with the actual source repositories
 
 </details>
 
@@ -1285,8 +1235,6 @@ This README separates what the published browser version can do from functionali
 <details open>
 <summary><h2><strong>Contributing 🤝</strong></h2></summary>
 
-
-
 Contributions, bug reports, and practical improvement suggestions are welcome when they preserve the existing project direction and do not replace its identity with a generic redesign.
 
 </details>
@@ -1296,8 +1244,6 @@ Contributions, bug reports, and practical improvement suggestions are welcome wh
 <details open>
 <summary><h3><strong>Reporting Issues 🐛</strong></h3></summary>
 
-
-
 When reporting a problem, include the page or workflow involved, what you expected, what actually happened, browser/device information when relevant, and a screenshot if the issue is visual.
 
 </details>
@@ -1306,8 +1252,6 @@ When reporting a problem, include the page or workflow involved, what you expect
 
 <details open>
 <summary><h3><strong>Requesting Additions 📝</strong></h3></summary>
-
-
 
 Feature requests should explain the user problem the addition would solve and how it fits the existing project. Project-specific improvements are preferred over adding features only because they are common in other applications.
 
@@ -1320,8 +1264,6 @@ Feature requests should explain the user problem the addition would solve and ho
 <details open>
 <summary><h2><strong>License 📜</strong></h2></summary>
 
-
-
 No license terms are assumed here. If the repository includes a `LICENSE` file, that file controls reuse. If it does not, normal copyright applies and permission should not be inferred from the repository being public.
 
 </details>
@@ -1333,11 +1275,9 @@ No license terms are assumed here. If the repository includes a `LICENSE` file, 
 <details open>
 <summary><h2><strong>Important Links 🔗</strong></h2></summary>
 
-
-
-*   **Live Project:** [https://apursley2012.github.io/themebulletin/](https://apursley2012.github.io/themebulletin/)
-*   **Repository:** [https://github.com/apursley2012/themebulletin](https://github.com/apursley2012/themebulletin)
-*   **Issues / Requests:** [https://github.com/apursley2012/themebulletin/issues/new/choose](https://github.com/apursley2012/themebulletin/issues/new/choose)
+- **Live Project:** [https://apursley2012.github.io/themebulletin/](https://apursley2012.github.io/themebulletin/)
+- **Repository:** [https://github.com/apursley2012/themebulletin](https://github.com/apursley2012/themebulletin)
+- **Issues / Requests:** [https://github.com/apursley2012/themebulletin/issues/new/choose](https://github.com/apursley2012/themebulletin/issues/new/choose)
 
 </details>
 
@@ -1347,7 +1287,6 @@ No license terms are assumed here. If the repository includes a `LICENSE` file, 
 
 <details open>
 <summary><h2><strong>Attribution ℹ️</strong></h2></summary>
-
 
 Project documentation and original project materials are credited to their respective sources where applicable.
 
