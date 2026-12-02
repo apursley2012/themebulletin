@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 
 <!--
   ThemeBulletin —
@@ -34,7 +34,7 @@
     <a class="skip-link" href="#main-content">Skip to main content</a>
     <!-- Shared site header and primary navigation. -->
     <!-- ThemeBulletin shared header template. Author: Alysha Pursley. Proprietary; see LICENSE. -->
-<header class="site-header">
+    <header class="site-header">
       <div class="site-header__inner">
         <a
           aria-label="ThemeBulletin home"
@@ -56,7 +56,9 @@
           aria-expanded="false"
           aria-label="Open navigation menu"
         >
-          <span class="menu-toggle__icon" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="menu-toggle__icon" aria-hidden="true"
+            ><span></span><span></span><span></span
+          ></span>
           <span>Menu</span>
         </button>
         <nav
@@ -68,12 +70,16 @@
             class="menu-close"
             type="button"
             aria-label="Close navigation menu"
-          >Close <span aria-hidden="true">×</span></button>
+          >
+            Close <span aria-hidden="true">×</span>
+          </button>
           <a href="../index.html">Theme Boards</a>
           <a href="../pages/about.html">About</a>
           <a href="../pages/case-study.html">Case Study</a>
           <a href="../pages/articles.html">Journal</a>
-          <a aria-current="page" href="../pages/accessibility.html">Accessibility</a>
+          <a aria-current="page" href="../pages/accessibility.html"
+            >Accessibility</a
+          >
           <a href="../pages/privacy.html">Privacy</a>
           <a href="../pages/terms.html">Terms</a>
           <a href="../pages/credits.html">Credits</a>
@@ -81,7 +87,8 @@
             href="https://github.com/apursley2012"
             rel="noopener noreferrer"
             target="_blank"
-          >GitHub</a>
+            >GitHub</a
+          >
         </nav>
         <div class="menu-backdrop" aria-hidden="true"></div>
       </div>
@@ -91,7 +98,10 @@
       <header class="hero detail-heading">
         <p class="eyebrow">ThemeBulletin</p>
         <h1>Accessibility</h1>
-        <p>Accessibility features, design limitations, and feedback for ThemeBulletin.</p>
+        <p>
+          Accessibility features, design limitations, and feedback for
+          ThemeBulletin.
+        </p>
       </header>
       <section class="editorial">
         <div class="editorial__intro">
@@ -101,26 +111,47 @@
         <article class="editorial__article">
           <h3>Approach</h3>
           <p>
-            ThemeBulletin uses semantic page structure, keyboard-operable controls, visible focus indicators, a skip link, descriptive page titles, text alternatives for theme previews, and reduced-motion styling. The accessibility review targets WCAG 2.2 Level AA.
+            ThemeBulletin uses semantic page structure, keyboard-operable
+            controls, visible focus indicators, a skip link, descriptive page
+            titles, text alternatives for theme previews, and reduced-motion
+            styling. The accessibility review targets WCAG 2.2 Level AA.
           </p>
           <h3>Known design constraint</h3>
           <p>
-            The corkboard preserves its square composition and scales uniformly to fit narrower viewports. The pinned items scale with the board, which may make small text harder to read on narrow screens. On each theme profile, the About page, and the error page, select “Read board contents at full text size (optional reading layout)” immediately before the board to reflow the same text and links without scaling them. Uncheck it to restore the original square view. On the homepage, select a category and expand “Browse these themes as a readable list (full-size text)” below the board. The separate “Browse all themes (full-size directory)” section lists every profile and stays available even if JavaScript is disabled or the catalog fails to initialize.
+            The corkboard preserves its square composition and scales uniformly
+            to fit narrower viewports. The pinned items scale with the board,
+            which may make small text harder to read on narrow screens. On each
+            theme profile, the About page, and the error page, select “Read
+            board contents at full text size (optional reading layout)”
+            immediately before the board to reflow the same text and links
+            without scaling them. Uncheck it to restore the original square
+            view. On the homepage, select a category and expand “Browse these
+            themes as a readable list (full-size text)” below the board. The
+            separate “Browse all themes (full-size directory)” section lists
+            every profile and stays available even if JavaScript is disabled or
+            the catalog fails to initialize.
           </p>
           <h3>Testing status</h3>
           <p>
-            These features are implemented in the source. Full WCAG 2.2 AA conformance has not been established; complete browser zoom, text-spacing, contrast, screen-reader, keyboard and physical-device testing is still required.
+            These features are implemented in the source. Full WCAG 2.2 AA
+            conformance has not been established; complete browser zoom,
+            text-spacing, contrast, screen-reader, keyboard and physical-device
+            testing is still required.
           </p>
           <h3>Feedback</h3>
           <p>
-            If a page or interaction creates an accessibility barrier, report the affected URL and the problem through the <a href="https://github.com/apursley2012/themebulletin/issues">ThemeBulletin issue tracker</a>.
+            If a page or interaction creates an accessibility barrier, report
+            the affected URL and the problem through the
+            <a href="https://github.com/apursley2012/themebulletin/issues"
+              >ThemeBulletin issue tracker</a
+            >.
           </p>
         </article>
       </section>
     </main>
     <!-- Shared site footer. -->
     <!-- ThemeBulletin shared footer template. Author: Alysha Pursley. Proprietary; see LICENSE. -->
-<footer class="site-footer">
+    <footer class="site-footer">
       <div class="site-footer__inner">
         <div>
           <img
@@ -132,7 +163,10 @@
             src="../assets/images/theme-bulletin-logo.png"
             width="1355"
           />
-          <p>A curated collection of standalone portfolio designs built for GitHub Pages.</p>
+          <p>
+            A curated collection of standalone portfolio designs built for
+            GitHub Pages.
+          </p>
         </div>
         <nav aria-label="Footer navigation">
           <a href="../index.html">Browse Themes</a>
@@ -141,7 +175,8 @@
             href="https://github.com/apursley2012"
             rel="noopener noreferrer"
             target="_blank"
-          >Alysha on GitHub</a>
+            >Alysha on GitHub</a
+          >
           <a href="../pages/case-study.html">Case Study</a>
           <a href="../pages/articles.html">Journal</a>
           <a href="../pages/privacy.html">Privacy</a>
@@ -150,8 +185,8 @@
           <a href="../pages/credits.html">Credits</a>
         </nav>
         <p class="site-footer__copyright">© 2026 Alysha Pursley.</p>
-
       </div>
     </footer>
-    <script src="../assets/js/board-square.js"></script></body>
+    <script src="../assets/js/board-square.js"></script>
+  </body>
 </html>
