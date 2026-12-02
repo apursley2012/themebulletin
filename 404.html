@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+
+<!--
+  ThemeBulletin —
+  File: /404.html
+  Purpose: Displays a responsive, branded 404 page and links visitors back to
+           the theme gallery.
+  Author: Alysha Pursley
+  Copyright: (c) 2026 Alysha Pursley.
+  License: Proprietary; see LICENSE
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <!-- GitHub Pages cannot set custom response headers; enforce supported CSP directives in the document. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' 'sha256-QJLc3Gjzy2R2gH0zvn/aEKrIMH6XeA0Hzjj0s9/tywM='; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="Alysha Pursley" name="author" />
+    <meta
+      content="The requested ThemeBulletin page could not be found."
+      name="description"
+    />
+    <title>Page Not Found | ThemeBulletin</title>
+    <!-- Restore correct site-relative assets even when GitHub Pages serves this
+         error document at a deeply nested missing URL. Local custom error hosting must use the domain root or the known themebulletin folder; arbitrary mount paths cannot be inferred from an unknown URL. -->
+    <!-- Keep this inline script byte-for-byte stable: its CSP hash depends on
+         its exact contents. Update the hash if the script changes. -->
+    <!-- prettier-ignore -->
+    <script>
+      (() => {
+        // For local file previews, use the document's own directory as the base.
+        if (location.protocol === "file:") return;
+
+        // A missing GitHub Pages URL can be nested; resolve assets from the
+        // project root rather than from the missing route's directory.
+        const segments = location.pathname.split("/").filter(Boolean);
+        const last = segments[segments.length - 1];
+        const projectIndex = segments.findIndex((part) =>
+          ["themebulletin", "themebulletin-main"].includes(part.toLowerCase())
+        );
+        const isProjectSite = location.hostname.endsWith(".github.io");
+
+        let root = "/";
+        if (projectIndex !== -1) {
+          // A missing nested route can itself end in 404.html.
+          root = `/${segments.slice(0, projectIndex + 1).join("/")}/`;
+        } else if (last === "404.html") {
+          // Directly viewing 404.html also works under a local subdirectory.
+          root = location.pathname.slice(0, location.pathname.lastIndexOf("/") + 1);
+        } else if (
+          isProjectSite &&
+          segments.length > 0 &&
+          !["index.html", "pages", "assets", "data"].includes(segments[0])
+        ) {
+          root = `/${segments[0]}/`;
+        }
+
+        const base = document.createElement("base");
+        base.href = root;
+        document.head.append(base);
+
+        // The skip link must target this error document, not the base URL.
+        document.addEventListener("DOMContentLoaded", () => {
+          const skip = document.querySelector(".skip-link");
+          if (skip) {
+            skip.href = `${location.pathname}${location.search}#main-content`;
+          }
+        });
+      })();
+    </script>
+    <!-- Use the same shared board and theme-profile styling as other pages. -->
+    <link href="assets/css/shared.css" rel="stylesheet" />
+    <link href="assets/css/theme-detail.css" rel="stylesheet" />
+    <link href="assets/css/404.css" rel="stylesheet" />
+    <script defer src="assets/js/mobile-navigation.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <!-- Shared site header and primary navigation. -->
+    <!-- ThemeBulletin shared header template. Author: Alysha Pursley. Proprietary; see LICENSE. -->
+<header class="site-header">
+      <div class="site-header__inner">
+        <a
+          aria-label="ThemeBulletin home"
+          class="site-brand"
+          href="index.html"
+        >
+          <img
+            alt="ThemeBulletin"
+            class="site-brand__logo"
+            height="375"
+            src="assets/images/theme-bulletin-logo.png"
+            width="1355"
+          />
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-controls="primary-navigation"
+          aria-expanded="false"
+          aria-label="Open navigation menu"
+        >
+          <span class="menu-toggle__icon" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span>Menu</span>
+        </button>
+        <nav
+          aria-label="Primary navigation"
+          class="site-nav"
+          id="primary-navigation"
+        >
+          <button
+            class="menu-close"
+            type="button"
+            aria-label="Close navigation menu"
+          >Close <span aria-hidden="true">×</span></button>
+          <a href="index.html">Theme Boards</a>
+          <a href="pages/about.html">About</a>
+          <a href="pages/case-study.html">Case Study</a>
+          <a href="pages/articles.html">Journal</a>
+          <a href="pages/accessibility.html">Accessibility</a>
+          <a href="pages/privacy.html">Privacy</a>
+          <a href="pages/terms.html">Terms</a>
+          <a href="pages/credits.html">Credits</a>
+          <a
+            href="https://github.com/apursley2012"
+            rel="noopener noreferrer"
+            target="_blank"
+          >GitHub</a>
+        </nav>
+        <div class="menu-backdrop" aria-hidden="true"></div>
+      </div>
+    </header>
+    <!-- Match the theme profiles: shared hero, fixed square board, and pinned cards. -->
+    <main class="detail-page" id="main-content">
+      <header class="hero detail-heading">
+        <p class="eyebrow">A pin went missing · Error 404</p>
+        <h1>Page Not Found</h1>
+        <p>
+          Looks like this address fell off the board. The page may have moved,
+          or the URL might have a typo.
+        </p>
+      </header>
+      <nav aria-label="Theme board navigation" class="detail-board-navigation">
+        <a href="index.html">← Back to Theme Boards</a>
+      </nav>
+      <input class="readable-board-toggle" type="checkbox" id="readable-board" />
+      <label class="readable-board-label" for="readable-board">Read board contents at full text size (optional reading layout)</label>
+      <div
+        aria-label="Page not found bulletin board; scales to fit the available width"
+        class="pinboard-viewport static-board-viewport"
+        role="region"
+        tabindex="0"
+      >
+        <article class="pinboard detail-pinboard" aria-label="Page not found">
+          <div class="detail-board-original-layout">
+            <section class="detail-polaroid-card">
+              <div class="not-found-polaroid__art" aria-hidden="true">
+                <strong class="not-found-polaroid__code">404</strong>
+              </div>
+              <span>Missing a page?</span>
+            </section>
+            <section class="detail-title-note">
+              <p>ThemeBulletin</p>
+              <h2>A pin went missing!</h2>
+              <div>
+                Don't worry. There are plenty of other themes and ideas
+                waiting on the board.
+              </div>
+            </section>
+            <section class="board-paper board-paper-about">
+              <p class="paper-kicker">What happened?</p>
+              <h2>Lost in the gallery?</h2>
+              <p>
+                This page isn't available at the address you entered.
+                It may have moved, or the link may be outdated.
+              </p>
+            </section>
+            <section class="board-paper board-paper-highlights">
+              <p class="paper-kicker">Find your way</p>
+              <h2>Where to next?</h2>
+              <ul>
+                <li>Explore the four category boards to discover more portfolio themes.</li>
+                <li>Read about the collection or open the <a href="pages/case-study.html">case study</a>.</li>
+              </ul>
+            </section>
+            <section class="board-paper board-paper-actions">
+              <div>
+                <p class="paper-kicker">Back on track</p>
+                <h2>Keep exploring</h2>
+                <p>Pick up where you left off.</p>
+              </div>
+              <div class="board-actions">
+                <a href="index.html">Browse Theme Boards</a>
+                <a href="pages/about.html">About ThemeBulletin</a>
+              </div>
+            </section>
+          </div>
+        </article>
+      </div>
+    </main>
+    <!-- Shared site footer. -->
+    <!-- ThemeBulletin shared footer template. Author: Alysha Pursley. Proprietary; see LICENSE. -->
+<footer class="site-footer">
+      <div class="site-footer__inner">
+        <div>
+          <img
+            alt="ThemeBulletin"
+            class="site-footer__logo"
+            decoding="async"
+            height="375"
+            loading="lazy"
+            src="assets/images/theme-bulletin-logo.png"
+            width="1355"
+          />
+          <p>A curated collection of standalone portfolio designs built for GitHub Pages.</p>
+        </div>
+        <nav aria-label="Footer navigation">
+          <a href="index.html">Browse Themes</a>
+          <a href="pages/about.html">About</a>
+          <a
+            href="https://github.com/apursley2012"
+            rel="noopener noreferrer"
+            target="_blank"
+          >Alysha on GitHub</a>
+          <a href="pages/case-study.html">Case Study</a>
+          <a href="pages/articles.html">Journal</a>
+          <a href="pages/privacy.html">Privacy</a>
+          <a href="pages/terms.html">Terms</a>
+          <a href="pages/accessibility.html">Accessibility</a>
+          <a href="pages/credits.html">Credits</a>
+        </nav>
+        <p class="site-footer__copyright">© 2026 Alysha Pursley.</p>
+
+      </div>
+    </footer>
+    <!-- Apply the exact same square-board scaling as the theme profiles. -->
+    <script src="assets/js/board-square.js"></script>
+  </body>
+</html>
