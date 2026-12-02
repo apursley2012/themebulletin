@@ -12,7 +12,7 @@
  * Third-party fonts: Google Fonts. Family licenses and source references are
  * listed on the Credits and Copyright page.
  */
-@import url("https://fonts.googleapis.com/css2?family=Englebert&family=Original+Surfer&family=Rancho&family=Ribeye+Marrow&family=Rubik+Doodle+Shadow&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Englebert&family=Original+Surfer&family=Rancho&family=Ribeye+Marrow&family=Rubik+Doodle+Shadow&display=swap');
 
 /* Central design tokens used by every page. Keep shared palette changes here. */
 :root {
@@ -52,7 +52,7 @@ body {
 body {
   margin: 0;
   min-height: 100vh;
-  font-family: "Englebert", cursive;
+  font-family: 'Englebert', cursive;
   font-weight: 400;
   font-style: normal;
   background: var(--color-background);
@@ -110,7 +110,7 @@ a {
 
 /* Buttons inherit the handwritten control style used throughout the board UI. */
 button {
-  font-family: "Rancho", cursive;
+  font-family: 'Rancho', cursive;
   font-weight: 400;
   font-style: normal;
   cursor: pointer;
@@ -132,7 +132,7 @@ button {
 }
 
 .hero h1 {
-  font-family: "Rubik Doodle Shadow", system-ui;
+  font-family: 'Rubik Doodle Shadow', system-ui;
   font-weight: 700;
   font-style: normal;
   font-size: 3.25rem;
@@ -140,7 +140,7 @@ button {
 }
 
 .hero p:last-child {
-  font-family: "Englebert", cursive;
+  font-family: 'Englebert', cursive;
   font-weight: 400;
   font-style: normal;
   font-size: 1.25rem;
@@ -170,7 +170,7 @@ button {
   box-sizing: border-box;
   font-size: 1rem;
   background-color: #dfaa73;
-  background-image: url("../images/cork-texture-tile.png");
+  background-image: url('../images/cork-texture-tile.png');
   background-repeat: repeat;
   background-size: 300px 300px;
   border: 24px solid #b3763b;
@@ -183,16 +183,18 @@ button {
 }
 
 .pinboard::before {
-  content: "";
+  content: '';
   position: absolute;
   inset: 0;
-  box-shadow: inset 12px 12px 20px #000000cc, inset -6px -6px 15px #00000073;
+  box-shadow:
+    inset 12px 12px 20px #000000cc,
+    inset -6px -6px 15px #00000073;
   pointer-events: none;
   z-index: 1;
 }
 
 .pinboard::after {
-  content: "";
+  content: '';
   position: absolute;
   inset: 0;
   border: 3px solid #4a2d14;
@@ -215,7 +217,7 @@ button {
   }
 
   .hero p:last-child {
-    font-family: "Englebert", cursive;
+    font-family: 'Englebert', cursive;
     font-weight: 400;
     font-style: normal;
     margin-left: auto;
@@ -239,7 +241,7 @@ body {
   flex-direction: column;
 }
 
-body>main {
+body > main {
   flex: 1;
 }
 
@@ -268,7 +270,14 @@ body>main {
   justify-content: flex-start;
   gap: 0.75rem 1rem;
   background-color: var(--color-paper-light);
-  background: linear-gradient(115deg, var(--color-paper-light) 0%, color-mix(in srgb, var(--color-hot-pink) 19%, var(--color-paper-light)) 31%, color-mix(in srgb, var(--color-sky) 31%, var(--color-paper-light)) 66%, color-mix(in srgb, var(--color-note-lime) 23%, var(--color-paper-light)) 100%);
+  background: linear-gradient(
+    115deg,
+    var(--color-paper-light) 0%,
+    color-mix(in srgb, var(--color-hot-pink) 19%, var(--color-paper-light)) 31%,
+    color-mix(in srgb, var(--color-sky) 31%, var(--color-paper-light)) 66%,
+    color-mix(in srgb, var(--color-note-lime) 23%, var(--color-paper-light))
+      100%
+  );
   color: var(--color-ink);
   border: 2px solid var(--color-ink);
   box-shadow: 5px 5px 0 var(--color-ink);
@@ -331,20 +340,24 @@ body>main {
   outline-offset: 2px;
 }
 
-.site-nav a[aria-current="page"] {
+.site-nav a[aria-current='page'] {
   background: var(--color-hot-pink);
   color: var(--color-ink);
   text-decoration: underline;
   text-decoration-thickness: 0.16em;
   text-underline-offset: 0.18em;
-  box-shadow: inset 0 0 0 2px var(--color-ink), 3px 3px 0 var(--color-ink);
+  box-shadow:
+    inset 0 0 0 2px var(--color-ink),
+    3px 3px 0 var(--color-ink);
 }
 
-.site-nav a[aria-current="page"]:hover,
-.site-nav a[aria-current="page"]:focus-visible {
+.site-nav a[aria-current='page']:hover,
+.site-nav a[aria-current='page']:focus-visible {
   background: #cf168b;
   color: var(--color-paper-light);
-  box-shadow: inset 0 0 0 2px var(--color-ink), 1px 1px 0 var(--color-ink);
+  box-shadow:
+    inset 0 0 0 2px var(--color-ink),
+    1px 1px 0 var(--color-ink);
 }
 
 /* Drawer controls are only shown when mobile JavaScript is active. */
@@ -359,7 +372,14 @@ body>main {
   margin-top: auto;
   padding: 0;
   background-color: var(--color-paper-light);
-  background: linear-gradient(115deg, var(--color-paper-light) 0%, color-mix(in srgb, var(--color-hot-pink) 19%, var(--color-paper-light)) 31%, color-mix(in srgb, var(--color-sky) 31%, var(--color-paper-light)) 66%, color-mix(in srgb, var(--color-note-lime) 23%, var(--color-paper-light)) 100%);
+  background: linear-gradient(
+    115deg,
+    var(--color-paper-light) 0%,
+    color-mix(in srgb, var(--color-hot-pink) 19%, var(--color-paper-light)) 31%,
+    color-mix(in srgb, var(--color-sky) 31%, var(--color-paper-light)) 66%,
+    color-mix(in srgb, var(--color-note-lime) 23%, var(--color-paper-light))
+      100%
+  );
   border-top: 2px solid var(--color-ink);
 }
 .site-footer__inner {
@@ -382,7 +402,7 @@ body>main {
   margin: 0.4rem auto 0;
   max-width: 44rem;
   color: #6e6172;
-  font-family: "Englebert", cursive;
+  font-family: 'Englebert', cursive;
   font-weight: 400;
   text-align: center;
 }
@@ -421,7 +441,6 @@ body>main {
   margin-bottom: 3rem;
 }
 
-
 /* Reusable paper-card primitives shared by About and theme-detail pages. */
 .board-paper {
   position: absolute;
@@ -434,7 +453,7 @@ body>main {
 }
 
 .board-paper h2 {
-  font-family: "Original Surfer", sans-serif;
+  font-family: 'Original Surfer', sans-serif;
   font-weight: 700;
   font-style: normal;
   font-size: 2.35rem;
@@ -442,7 +461,7 @@ body>main {
 }
 
 .board-paper p {
-  font-family: "Englebert", cursive;
+  font-family: 'Englebert', cursive;
   font-weight: 400;
   font-style: normal;
   font-size: 1.3rem;
@@ -540,7 +559,7 @@ body>main {
     border-radius: 4px;
     background: var(--color-sky);
     color: var(--color-ink);
-    font-family: "Original Surfer", sans-serif;
+    font-family: 'Original Surfer', sans-serif;
     font-size: 1rem;
     font-weight: 700;
     box-shadow: 3px 3px 0 var(--color-ink);
@@ -571,7 +590,8 @@ body>main {
     height: 100vh;
     height: 100dvh;
     max-height: 100dvh;
-    padding: max(1rem, env(safe-area-inset-top)) 1.1rem max(1.25rem, env(safe-area-inset-bottom));
+    padding: max(1rem, env(safe-area-inset-top)) 1.1rem
+      max(1.25rem, env(safe-area-inset-bottom));
     display: flex;
     flex-direction: column;
     flex-wrap: nowrap;
@@ -611,7 +631,7 @@ body>main {
     border: 2px solid var(--color-ink);
     background: #ff9bd1;
     color: var(--color-ink);
-    font-family: "Original Surfer", sans-serif;
+    font-family: 'Original Surfer', sans-serif;
     font-size: 1rem;
     font-weight: 700;
     touch-action: manipulation;
@@ -673,14 +693,14 @@ body>main {
 }
 
 .hero h1 {
-  font-family: "Rubik Doodle Shadow", system-ui;
+  font-family: 'Rubik Doodle Shadow', system-ui;
   font-style: normal;
   font-weight: 700;
   font-size: 2.25rem;
 }
 
 .hero h2 {
-  font-family: "Original Surfer", sans-serif;
+  font-family: 'Original Surfer', sans-serif;
   font-weight: 700;
   font-style: normal;
   font-size: 2rem;
@@ -702,7 +722,7 @@ body>main {
 .board-paper::before,
 .about-title-note::before,
 .detail-title-note::before {
-  content: "";
+  content: '';
   position: absolute;
   top: 9px;
   left: 50%;
@@ -711,8 +731,9 @@ body>main {
   height: 21px;
   translate: -50% 0;
   border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, #fff9 0 18%, transparent 19%),
-      radial-gradient(circle, var(--tack-color) 0 60%, var(--tack-shadow) 61%);
+  background:
+    radial-gradient(circle at 35% 30%, #fff9 0 18%, transparent 19%),
+    radial-gradient(circle, var(--tack-color) 0 60%, var(--tack-shadow) 61%);
   box-shadow: 0 3px 5px #0008;
 }
 
@@ -878,7 +899,15 @@ body {
     padding: 1.75rem 1rem;
     gap: 1.15rem;
     background-color: var(--color-paper-light);
-    background: linear-gradient(115deg, var(--color-paper-light) 0%, color-mix(in srgb, var(--color-hot-pink) 19%, var(--color-paper-light)) 31%, color-mix(in srgb, var(--color-sky) 31%, var(--color-paper-light)) 66%, color-mix(in srgb, var(--color-note-lime) 23%, var(--color-paper-light)) 100%);
+    background: linear-gradient(
+      115deg,
+      var(--color-paper-light) 0%,
+      color-mix(in srgb, var(--color-hot-pink) 19%, var(--color-paper-light))
+        31%,
+      color-mix(in srgb, var(--color-sky) 31%, var(--color-paper-light)) 66%,
+      color-mix(in srgb, var(--color-note-lime) 23%, var(--color-paper-light))
+        100%
+    );
     border: 2px solid var(--color-ink);
     box-shadow: 5px 5px 0 var(--color-ink);
   }
@@ -953,7 +982,9 @@ body {
   padding: clamp(12px, 3vw, 32px);
   overflow: visible;
 }
-.readable-board-toggle:checked ~ .static-board-viewport :is(.about-board-original-layout, .detail-board-original-layout) {
+.readable-board-toggle:checked
+  ~ .static-board-viewport
+  :is(.about-board-original-layout, .detail-board-original-layout) {
   position: relative;
   inset: auto;
   width: auto;
@@ -963,7 +994,15 @@ body {
   gap: 1.5rem;
   translate: none;
 }
-.readable-board-toggle:checked ~ .static-board-viewport :is(.board-paper, .detail-polaroid-card, .detail-title-note, .about-title-note, .board-back-note) {
+.readable-board-toggle:checked
+  ~ .static-board-viewport
+  :is(
+    .board-paper,
+    .detail-polaroid-card,
+    .detail-title-note,
+    .about-title-note,
+    .board-back-note
+  ) {
   position: relative;
   inset: auto;
   width: auto;
@@ -974,15 +1013,27 @@ body {
   translate: none;
   overflow: visible;
 }
-.readable-board-toggle:checked ~ .static-board-viewport :is(.board-paper-actions, .board-paper-about dl, .board-paper-highlights ul, .board-actions) {
+.readable-board-toggle:checked
+  ~ .static-board-viewport
+  :is(
+    .board-paper-actions,
+    .board-paper-about dl,
+    .board-paper-highlights ul,
+    .board-actions
+  ) {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
 }
-.readable-board-toggle:checked ~ .static-board-viewport .detail-polaroid-card img {
+.readable-board-toggle:checked
+  ~ .static-board-viewport
+  .detail-polaroid-card
+  img {
   max-width: 100%;
   height: auto;
 }
-.readable-board-toggle:checked ~ .static-board-viewport :is(.board-paper, .detail-title-note, .about-title-note) {
+.readable-board-toggle:checked
+  ~ .static-board-viewport
+  :is(.board-paper, .detail-title-note, .about-title-note) {
   padding: 2rem 1rem 1rem;
   overflow-wrap: anywhere;
 }
@@ -994,7 +1045,9 @@ body {
 .readable-board-toggle:checked ~ .static-board-viewport {
   aspect-ratio: auto;
 }
-.readable-board-toggle:checked ~ .static-board-viewport :is(.board-actions a, .paper-button, .board-back-note) {
+.readable-board-toggle:checked
+  ~ .static-board-viewport
+  :is(.board-actions a, .paper-button, .board-back-note) {
   min-height: 44px;
 }
 .fallback-directory {
@@ -1012,16 +1065,23 @@ body {
 .readable-board-toggle:checked ~ .static-board-viewport .detail-polaroid-card {
   padding: 2rem 1rem 1rem;
 }
-.readable-board-toggle:checked ~ .static-board-viewport .detail-polaroid-card span {
+.readable-board-toggle:checked
+  ~ .static-board-viewport
+  .detail-polaroid-card
+  span {
   white-space: normal;
   overflow-wrap: anywhere;
   font-size: clamp(1.25rem, 4vw, 2.25rem);
 }
-.readable-board-toggle:checked ~ .static-board-viewport .not-found-polaroid__art {
+.readable-board-toggle:checked
+  ~ .static-board-viewport
+  .not-found-polaroid__art {
   height: auto;
   min-height: 120px;
 }
-.readable-board-toggle:checked ~ .static-board-viewport .not-found-polaroid__code {
+.readable-board-toggle:checked
+  ~ .static-board-viewport
+  .not-found-polaroid__code {
   font-size: clamp(2.5rem, 16vw, 8rem);
 }
 
@@ -1034,7 +1094,9 @@ body {
   outline: 2px solid var(--color-accent-primary);
   outline-offset: 2px;
 }
-.readable-board-toggle:checked ~ .static-board-viewport :is(a, button):focus-visible {
+.readable-board-toggle:checked
+  ~ .static-board-viewport
+  :is(a, button):focus-visible {
   outline: 3px solid var(--color-ink);
   outline-offset: 3px;
 }
@@ -1064,11 +1126,15 @@ body {
   outline: 3px solid var(--color-ink);
   outline-offset: 3px;
 }
-.readable-board-toggle:checked ~ .static-board-viewport :is(.board-paper, .detail-title-note, .about-title-note) {
+.readable-board-toggle:checked
+  ~ .static-board-viewport
+  :is(.board-paper, .detail-title-note, .about-title-note) {
   min-width: 0;
   overflow-wrap: anywhere;
 }
-.readable-board-toggle:checked ~ .static-board-viewport :is(.board-actions a, .paper-button, .board-back-note) {
+.readable-board-toggle:checked
+  ~ .static-board-viewport
+  :is(.board-actions a, .paper-button, .board-back-note) {
   max-width: 100%;
   white-space: normal;
   overflow-wrap: anywhere;
@@ -1093,7 +1159,9 @@ body {
   min-width: 0;
   max-width: 100%;
 }
-.readable-board-toggle:checked ~ .static-board-viewport .not-found-polaroid__code {
+.readable-board-toggle:checked
+  ~ .static-board-viewport
+  .not-found-polaroid__code {
   max-width: 100%;
   overflow-wrap: anywhere;
   text-align: center;

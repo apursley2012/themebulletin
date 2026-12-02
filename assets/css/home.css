@@ -33,12 +33,12 @@
   border-radius: 999px;
   background: transparent;
   color: var(--color-text);
-  font-family: "Original Surfer", sans-serif;
+  font-family: 'Original Surfer', sans-serif;
   font-weight: 700;
   font-style: normal;
 }
 
-.category-navigation button[aria-pressed="true"] {
+.category-navigation button[aria-pressed='true'] {
   background: var(--color-accent-primary);
   color: var(--color-background);
   text-decoration: underline;
@@ -65,7 +65,7 @@
 }
 
 .note::before {
-  content: "";
+  content: '';
   position: absolute;
   top: 0.38rem;
   left: 50%;
@@ -73,7 +73,8 @@
   width: 19px;
   height: 19px;
   border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, #fff9 0 18%, transparent 19%),
+  background:
+    radial-gradient(circle at 35% 30%, #fff9 0 18%, transparent 19%),
     radial-gradient(
       circle,
       var(--tack-color, var(--color-hot-pink)) 0 60%,
@@ -103,14 +104,14 @@
 }
 
 .note h2 {
-  font-family: "Original Surfer", sans-serif;
+  font-family: 'Original Surfer', sans-serif;
   font-weight: 700;
   font-style: normal;
   font-size: 1.5rem;
 }
 
 .note p {
-  font-family: "Englebert", cursive;
+  font-family: 'Englebert', cursive;
   font-weight: 400;
   font-style: normal;
   font-size: 1.125rem;
@@ -134,7 +135,7 @@
 
 .category-note-title {
   display: block;
-  font-family: "Original Surfer", sans-serif;
+  font-family: 'Original Surfer', sans-serif;
   font-weight: 700;
   font-style: normal;
   margin: 0 0 0.45rem;
@@ -143,7 +144,7 @@
 
 .category-note-count {
   display: block;
-  font-family: "Englebert", cursive;
+  font-family: 'Englebert', cursive;
   font-weight: 400;
   font-style: normal;
   font-size: 1.125rem;
@@ -187,7 +188,7 @@
 }
 
 .theme-note h2 {
-  font-family: "Original Surfer", sans-serif;
+  font-family: 'Original Surfer', sans-serif;
   font-size: 1.35rem;
   font-weight: 700;
   line-height: 1.2;
@@ -243,7 +244,7 @@
   display: list-item;
   padding-block: 0.6rem;
   cursor: pointer;
-  font-family: "Original Surfer", sans-serif;
+  font-family: 'Original Surfer', sans-serif;
   font-weight: 700;
 }
 
@@ -261,12 +262,11 @@
   min-height: 44px;
   padding: 0.5rem;
   color: var(--color-ink);
-  font-family: "Englebert", cursive;
+  font-family: 'Englebert', cursive;
   font-size: 1.125rem;
   font-weight: 700;
   overflow-wrap: anywhere;
 }
-
 
 .board-pagination span {
   min-width: 250px;
@@ -315,22 +315,22 @@
 
 /* Category notes share one top-aligned row with equal cork-side gaps. */
 .category-note:nth-child(1) {
-  left: 62.40px;
+  left: 62.4px;
   top: 66px;
   --r: -2deg;
 }
 .category-note:nth-child(2) {
-  left: 344.80px;
+  left: 344.8px;
   top: 66px;
   --r: 2deg;
 }
 .category-note:nth-child(3) {
-  left: 627.20px;
+  left: 627.2px;
   top: 66px;
   --r: -2deg;
 }
 .category-note:nth-child(4) {
-  left: 909.60px;
+  left: 909.6px;
   top: 66px;
   --r: 2deg;
 }
@@ -446,7 +446,6 @@
 .category-note::after {
   content: none;
 }
-
 
 /* Keep the interactive shell hidden until initialization succeeds. */
 .category-navigation[hidden],

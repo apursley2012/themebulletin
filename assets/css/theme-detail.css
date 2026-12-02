@@ -14,7 +14,7 @@
 }
 
 .detail-heading h1 {
-  font-family: "Rubik Doodle Shadow", system-ui;
+  font-family: 'Rubik Doodle Shadow', system-ui;
   font-style: normal;
   font-weight: 700;
   font-size: clamp(2.25rem, 2.91vw + 1.33rem, 4.25rem);
@@ -38,7 +38,7 @@
   border-radius: 999px;
   background: transparent;
   color: var(--color-text);
-  font-family: "Original Surfer", sans-serif;
+  font-family: 'Original Surfer', sans-serif;
   font-size: 1rem;
   font-weight: 700;
   text-decoration: none;
@@ -94,7 +94,7 @@
 }
 
 .detail-polaroid-card::before {
-  content: "";
+  content: '';
   position: absolute;
   top: 8px;
   left: 50%;
@@ -120,7 +120,7 @@
 .detail-polaroid-card span {
   display: block;
   margin-top: 16px;
-  font-family: "Ribeye Marrow", serif;
+  font-family: 'Ribeye Marrow', serif;
   font-weight: 700;
   font-size: 2.25rem;
   font-style: normal;
@@ -154,10 +154,8 @@
   --tack-shadow: var(--color-pin-cyan-shadow);
 }
 
-
-
 .detail-title-note p {
-  font-family: "Englebert", cursive;
+  font-family: 'Englebert', cursive;
   font-style: normal;
   margin: 0 0 0.9rem;
   font-size: 1.625rem;
@@ -168,7 +166,7 @@
 }
 
 .detail-title-note h2 {
-  font-family: "Ribeye Marrow", serif;
+  font-family: 'Ribeye Marrow', serif;
   font-weight: 700;
   font-style: normal;
   font-size: 2rem;
@@ -196,7 +194,7 @@
   padding: 1.5rem;
 }
 
-.board-paper-about>p:not(.paper-kicker) {
+.board-paper-about > p:not(.paper-kicker) {
   max-width: 100%;
 }
 
@@ -295,7 +293,7 @@
   }
 
   .detail-heading p {
-    font-family: "Englebert", cursive;
+    font-family: 'Englebert', cursive;
     font-weight: 400;
     font-style: normal;
     margin-left: auto;
@@ -308,8 +306,9 @@
  * geometry across each component.
  */
 .detail-polaroid-card::before {
-  background: radial-gradient(circle at 35% 30%, #fff9 0 18%, transparent 19%),
-      radial-gradient(
+  background:
+    radial-gradient(circle at 35% 30%, #fff9 0 18%, transparent 19%),
+    radial-gradient(
       circle,
       var(--tack-color, var(--color-hot-pink)) 0 60%,
       var(--tack-shadow, var(--color-hot-pink-shadow)) 61%
@@ -320,8 +319,6 @@
   --tack-color: var(--color-hot-pink);
   --tack-shadow: var(--color-hot-pink-shadow);
 }
-
-
 
 .board-paper-about {
   --tack-color: var(--color-pin-green);
@@ -337,4 +334,3 @@
   --tack-color: var(--color-pin-purple);
   --tack-shadow: var(--color-pin-purple-shadow);
 }
-
